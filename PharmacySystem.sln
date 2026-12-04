@@ -3,7 +3,58 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37502.11 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pharmacy.Api", "Pharmacy.Api\Pharmacy.Api.csproj", "{EDED5DED-38A1-4089-B5DC-D181709765EC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E} = {D3E84639-ED87-4D36-B35B-FD344F17CF1E}
+		{DA886AAD-A71E-4298-9600-7D608E52C5BA} = {DA886AAD-A71E-4298-9600-7D608E52C5BA}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pharmacy.Tests", "Pharmacy.Tests\Pharmacy.Tests.csproj", "{875335DA-C11E-47D5-BC27-9EBBE46B5C8B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE} = {5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E} = {D3E84639-ED87-4D36-B35B-FD344F17CF1E}
+		{EDED5DED-38A1-4089-B5DC-D181709765EC} = {EDED5DED-38A1-4089-B5DC-D181709765EC}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pharmacy.Domain", "Pharmacy.Domain\Pharmacy.Domain.csproj", "{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pharmacy.Application", "Pharmacy.Application\Pharmacy.Application.csproj", "{D3E84639-ED87-4D36-B35B-FD344F17CF1E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE} = {5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pharmacy.Infrastructure", "Pharmacy.Infrastructure\Pharmacy.Infrastructure.csproj", "{DA886AAD-A71E-4298-9600-7D608E52C5BA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E} = {D3E84639-ED87-4D36-B35B-FD344F17CF1E}
+	EndProjectSection
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDED5DED-38A1-4089-B5DC-D181709765EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDED5DED-38A1-4089-B5DC-D181709765EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDED5DED-38A1-4089-B5DC-D181709765EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDED5DED-38A1-4089-B5DC-D181709765EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{875335DA-C11E-47D5-BC27-9EBBE46B5C8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{875335DA-C11E-47D5-BC27-9EBBE46B5C8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{875335DA-C11E-47D5-BC27-9EBBE46B5C8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{875335DA-C11E-47D5-BC27-9EBBE46B5C8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CF1E1A1-C2FD-4176-BA64-B329393F9EAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3E84639-ED87-4D36-B35B-FD344F17CF1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA886AAD-A71E-4298-9600-7D608E52C5BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA886AAD-A71E-4298-9600-7D608E52C5BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA886AAD-A71E-4298-9600-7D608E52C5BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA886AAD-A71E-4298-9600-7D608E52C5BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
