@@ -12,7 +12,6 @@ namespace Pharmacy.Application.Interfaces
         DbSet<Medication> Medications { get; }
         DbSet<MedicationBatch> MedicationBatches { get; }
         DbSet<User> Users { get; }
-
         Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
     }
 }
