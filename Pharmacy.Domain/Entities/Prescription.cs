@@ -1,25 +1,20 @@
-﻿using Pharmacy.Domain.Entity;
-using Pharmacy.Domain.Enums;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Pharmacy.Domain.Enums;
 
 namespace Pharmacy.Domain.Entities
 {
     public class Prescription
     {
         public Guid Id { get; set; }
+        public string PrescriptionCode { get; set; } = string.Empty;
         public Guid PatientId { get; set; }
         public User Patient { get; set; } = null!;
         public Guid DoctorId { get; set; }
         public User Doctor { get; set; } = null!;
-        public PrescriptionStatus PrescriptionStatus { get; set; } = PrescriptionStatus.Active;
-        public PrescriptionType PrescriptionType { get; set; }
+        public PrescriptionStatus Status { get; set; } = PrescriptionStatus.Active;
+        public PrescriptionType Type { get; set; }
         public DateTimeOffset IssuedAt { get; set; } = DateTimeOffset.UtcNow;
-        public DateTimeOffset ValidUntil { get; set; }
+        public DateOnly ValidUntil { get; set; }
         public string? Notes { get; set; }
-
+        public ICollection<PrescriptionItem> Items { get; set; } = [];
     }
 }
